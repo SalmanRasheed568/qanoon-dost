@@ -1,0 +1,27 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Local data that must not be committed by accident
+chroma_db/
+uploads/
+*.pdf
+
+# OS and editors
+Thumbs.db
+Desktop.ini
+.DS_Store
